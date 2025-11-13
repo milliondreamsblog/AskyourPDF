@@ -48,3 +48,23 @@ logs/
 venu/
 # Or more specifically
 venu/Lib/site-packages/
+
+# Node dependencies
+frontend/node_modules/
+# Python virtualenv
+backend/venu/
+
+# macOS / system files
+__MACOSX/
+.DS_Store
+._*
+
+# Ignore OS-metadata / macOS artifacts
+__MACOSX/
+._*
+
+# Ignore frontend dependencies
+frontend/node_modules/
+
+# If you have other parts to ignore (backend packages, venv, etc), add them too
+
